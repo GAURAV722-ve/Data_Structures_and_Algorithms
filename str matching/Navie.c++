@@ -23,8 +23,9 @@ int naive_str(string s, string p){
 int main(){
     string s = "ababababbbaaaba";
     string p = "aaaba";
-    if(naive_str(s,p) != -1){
-        cout<<"IDX : "<<naive_str(s,p);
+    int t = naive_str(s,p);
+    if(t != -1){
+        cout<<"IDX : "<<t;
     }else{
         cout<<"false";
     }
